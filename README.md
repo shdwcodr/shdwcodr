@@ -1,47 +1,88 @@
 # shdwcodr
 
-> systems-focused. quietly building. always watching.
+> systems-minded. research-driven. quietly building things that matter.
 
 ---
 
-### 👨‍💻 Who Am I?
+### 👾 Who Am I?
 
-I’m a cybersecurity-focused dev working in silence toward **Google Summer of Code 2026**, contributing to core open-source projects like the **Tor Daemon**, and preparing for kernel-level work.  
-No noise — just code, commits, and long-term leverage.
+I'm a cybersecurity researcher and developer interested in the intersection of **AI, security, explainability, and human decision-making**.
 
----
+My work revolves around understanding how intelligent systems behave, how we can make them more interpretable, and how they can support better decisions in security-critical environments.
 
-### 🛠️ Current Focus
+I've also spent time exploring the open-source ecosystem, including the **Tor Project and Linux**, experimenting with systems-level development, and figuring out what happens beneath the abstractions.
 
-- 🔐 **Low-level systems dev** (C, C++)
-- 🧠 **Tor Project contributor** – daemon-level contributions
-- 🛠️ **ONiST** – an OSINT tool that digs deep, correlates public data for threat analysis
-- 🧰 Building automation tools, solving CTFs, prepping for real-world red team ops
+Currently focused on research, mathematics, and building a stronger foundation in computer science.
+
+No artificial hype. Just curiosity, experiments, and work worth doing.
 
 ---
 
-### 🧃 Core Stack
+### 🔬 Current Focus
 
-Languages: Python, C, C++
-Tools: Git, Linux, Bash, SQL
-Interests: OSINT, Red Teaming, Protocol Tinkering, API Automation
-🔍 Upcoming
-📍 [x] First accepted MR to Tor
+- 🔐 **Cybersecurity Research** — security analysis, threat intelligence, and intelligent security systems.
+- 🧠 **Explainable AI (XAI)** — interpretability, explanation evaluation, and understanding model behaviour.
+- 📄 **Research & Publications** — exploring AI, cybersecurity, privacy, and responsible machine learning.
+- ⚖️ **Human–AI Collaboration** — designing systems that augment human judgement rather than blindly replace it.
+- 💻 **Systems & Software Engineering** — strengthening Python and C fundamentals and exploring low-level systems.
+- 🌏 **Research-driven Graduate Study** — preparing for advanced study and research opportunities in computer science.
 
-📍 [ ] ONiST public beta release
+---
 
-📍 [ ] CTF writeups (once the wins come in)
+### 🧪 Research Interests
 
-📍 [ ] Kernel patch contributions
+- Explainable and Interpretable AI
+- AI for Cybersecurity
+- Human–AI Collaboration and Intelligence Augmentation
+- Ethical Cybersecurity and Responsible AI
+- Security Incident Response and Decision Intelligence
+- Privacy, Trust, and Reliable Machine Learning
 
-🤝 Let’s Connect
-📬 Email: shadowcoder111@proton.me
+---
 
-🧠 Discord: shdwcodr
+### 🧰 Tech Stack
 
-🧷 X / Twitter: @shadow_c0der
+**Languages**  
+Python · C · SQL
 
-💼 LinkedIn: samiksha-p
+**Tools & Workflow**  
+Git · GitHub · Linux · VS Code
 
-💬 Philosophy
-"Build in silence. Drop commits like blades. Let the impact do the talking."
+**Exploring**  
+Machine Learning · Explainable AI · Systems Programming · Security Automation
+
+*Still learning. Still experimenting. Always digging deeper.*
+
+---
+
+### 🌱 Open Source & Exploration
+
+I've explored open-source development through projects and ecosystems such as:
+
+- 🧅 **Tor Project** — exploring privacy-focused infrastructure and systems-level development.
+- 🐧 **Linux** — exploring operating systems, low-level concepts, and the open-source development workflow.
+
+These explorations have been part of figuring out where my interests lie, experimenting with unfamiliar codebases, and learning by getting my hands dirty.
+
+---
+
+### 🧭 Beyond the Terminal
+
+Interested in mathematics, the foundations of machine learning, and the questions that emerge when human judgement meets intelligent systems.
+
+Currently learning Japanese, studying mathematical foundations, and exploring the ideas behind the systems I want to build.
+
+---
+
+### 🤝 Connect
+
+- **Email:** shadowcoder111@proton.me / samiksha.palav27@gmail.com
+- **Discord:** shdwcodr
+- **X / Twitter:** @shadow_c0der
+- **LinkedIn:** [samiksha-p](https://www.linkedin.com/in/samiksha-p/)
+
+---
+
+### 💬 Philosophy
+
+> "Build quietly. Question everything. Make the work speak."
