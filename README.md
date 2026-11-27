@@ -43,7 +43,7 @@ No artificial hype. Just curiosity, experiments, and work worth doing.
 ### 🧰 Tech Stack
 
 **Languages**  
-Python · C · SQL
+Python · C · C++
 
 **Tools & Workflow**  
 Git · GitHub · Linux · VS Code
@@ -79,7 +79,7 @@ Currently learning Japanese, studying mathematical foundations, and exploring th
 - **Email:** shadowcoder111@proton.me / samiksha.palav27@gmail.com
 - **Discord:** shdwcodr
 - **X / Twitter:** @shadow_c0der
-- **LinkedIn:** [samiksha-p](https://www.linkedin.com/in/samiksha-p/)
+- **LinkedIn:** [samiksha-p](https://www.linkedin.com/in/samiksha-palav/)
 
 ---
 
